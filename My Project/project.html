@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body class="text-gray-800">
+    <header class="bg-white sticky top-0 z-10">
+      <nav class="max-w-7xl mx-auto py-5 flex justify-between item-center">
+        <h1 class="text-xl font-bold text-blue-600">Northvale</h1>
+        <ul class="md:flex hidden gap-8 font-medium">
+          <li><a href="" class="nav-link">Features</a></li>
+          <li><a href="" class="nav-link">Process</a></li>
+          <li><a href="" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--Main Section-->
+    <section class="max-w-7xl mx-auto py-12 body">
+      <div class="grid md:grid-cols-2 gap-12 items-center acc">
+        <div>
+          <p class="top text-blue-500 font-bold text-sm tracking-widest mb-5">
+            PERSONAL FINANCE
+          </p>
+          <h1 class="mon text-6xl font-bold my-5">
+            Money tools that stay clear
+          </h1>
+          <p
+            class="wrt text-sm font-semibold text-gray-500 max-w-80 tracking-tight"
+          >
+            Budgets, saving goal and spending insight in one tidy dashboard.
+          </p>
+          <button
+            class="btn bg-blue-600 px-5 py-2.5 rounded-xl text-gray-100 mt-7 mr-5"
+          >
+            Open an account
+          </button>
+          <button
+            class="btn rounded-xl text-blue-500 px-6 py-2 font-semibold border-blue-500 border-2"
+          >
+            See Pricing
+          </button>
+        </div>
+        <div class="">
+          <div class="amt-box bg-blue-100 p-9 rounded-3xl flex flex-col">
+            <p class="text-sm text-gray-500">Total Balance</p>
+            <h1 class="amt font-semibold text-5xl">[AMOUNT]</h1>
+            <div class="mt-2 h-2 rounded-full bg-blue-700 line"></div>
+          </div>
+          <div class="grid md:grid-cols-2 gap-5 items-center mt-5">
+            <div class="bg-gray-100 p-12 rounded-2xl flex flex-col"></div>
+            <div class="bg-gray-100 p-12 rounded-2xl flex flex-col"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-gray-100 mx-auto py-20 mt-10">
+      <div class="max-w-7xl mx-auto py-12">
+        <p class="font-bold text-3xl">Built for everyday money</p>
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3 bg-gray-100 py-10">
+          <div class="rounded-3xl bg-white p-8 md:col-span-2 px-10 pb-20">
+            <h3 class="text-2xl font-bold">Budgets</h3>
+            <p class="mt-2 text-gray-500">Set limits by category.</p>
+          </div>
+
+          <div class="rounded-3xl bg-blue-100 p-8 pb-20">
+            <h3 class="text-2xl font-bold">Savings</h3>
+            <p class="mt-2 text-gray-500">Automate your goals.</p>
+          </div>
+          <div class="rounded-3xl bg-blue-100 p-8 pb-20">
+            <h3 class="text-2xl font-bold">Insights</h3>
+            <p class="mt-2 text-gray-500">Understand where money goes.</p>
+          </div>
+
+          <div class="rounded-3xl bg-white p-8 md:col-span-2 pb-20">
+            <h3 class="text-2xl font-bold">Security</h3>
+            <p class="mt-2 text-gray-500">Bank-level protection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="max-w-7xl mx-auto py-20 mt-10">
+      <div class="grid md:grid-cols-2">
+        <div>
+          <p class="font-bold text-4xl">How it Works</p>
+          <p class="font-semibold text-gray-500 text-md py-5 tracking-wide">
+            Three quick steps.
+          </p>
+        </div>
+        <ol class="relative space-y-8">
+          <div
+            class="absolute left-5 top-3 bottom-5 mt-5 w-px bg-gray-300"
+          ></div>
+
+          <li class="relative flex items-center gap-4">
+            <span
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-700 font-bold text-white"
+              >1</span
+            >
+            <span class="text-2xl font-semibold">Link accounts</span>
+          </li>
+          <li class="relative flex items-center gap-4">
+            <span
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-700 font-bold text-white"
+              >2</span
+            >
+            <span class="text-2xl font-semibold">Set goals</span>
+          </li>
+          <li class="relative flex items-center gap-4">
+            <span
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-700 font-bold text-white"
+              >3</span
+            >
+            <span class="text-2xl font-semibold">Watch progress</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto py-20 mt-10 justify-between">
+      <div class="px-9 py-12 bg-blue-700 rounded-3xl flex justify-between">
+        <p class="text-gray-100 mr-20 font-bold text-4xl max-w-md">
+          Take control of your money
+        </p>
+        <button
+          class="bg-gray-100 px-5 rounded-xl text-blue-700 m-5 font-semibold"
+        >
+          Open an account
+        </button>
+      </div>
+    </section>
+  </body>
+</html>
