@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumen Academy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="project2.css" />
+  </head>
+  <body class="text-gray-900">
+    <section class="hero">
+      <header>
+        <nav class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+          <h1 class="text-lg font-bold text-violet-700">Lumen Academy</h1>
+          <ul class="flex gap-6 text-sm text-gray-700">
+            <li><a href="#courses" class="nav-link">Courses</a></li>
+            <li><a href="#mentors" class="nav-link">Mentors</a></li>
+            <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="max-w-7xl mx-auto px-6 pt-10 pb-20 text-center">
+        <p class="text-xs font-semibold tracking-widest text-violet-700">
+          ONLINE LEARNING
+        </p>
+        <h2 class="text-4xl md:text-5xl font-extrabold mt-3">
+          Learn new skills at your pace
+        </h2>
+        <p class="text-gray-600 mt-5">
+          Short, practical courses taught by working professionals.
+        </p>
+
+        <div
+          class="search-box bg-white rounded-xl p-1.5 mt-8 mx-auto max-w-xl flex items-center gap-2"
+        >
+          <input
+            type="text"
+            aria-label="Search courses"
+            placeholder="Search courses"
+            class="flex-1 min-w-0 px-4 py-2.5 text-sm bg-transparent outline-none"
+          />
+          <button
+            class="btn bg-violet-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg"
+          >
+            Search
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="max-w-7xl mx-auto px-6 py-20">
+      <h2 class="text-3xl font-extrabold">Popular courses</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5 mt-8">
+        <div class="card rounded-2xl border border-gray-200 overflow-hidden">
+          <div class="h-28 bg-violet-100"></div>
+          <div class="p-4 pb-5">
+            <p class="text-xs font-semibold tracking-wide text-violet-700">COURSE</p>
+            <h3 class="text-lg font-bold mt-1">Design</h3>
+            <p class="text-sm text-gray-600 mt-1">Layout, colour and type.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-2xl border border-gray-200 overflow-hidden">
+          <div class="h-28 bg-gray-100"></div>
+          <div class="p-4 pb-5">
+            <p class="text-xs font-semibold tracking-wide text-violet-700">COURSE</p>
+            <h3 class="text-lg font-bold mt-1">Code</h3>
+            <p class="text-sm text-gray-600 mt-1">Build real projects.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-2xl border border-gray-200 overflow-hidden">
+          <div class="h-28 bg-violet-100"></div>
+          <div class="p-4 pb-5">
+            <p class="text-xs font-semibold tracking-wide text-violet-700">COURSE</p>
+            <h3 class="text-lg font-bold mt-1">Business</h3>
+            <p class="text-sm text-gray-600 mt-1">Plan, pitch and grow.</p>
+          </div>
+        </div>
+
+        <div class="card rounded-2xl border border-gray-200 overflow-hidden">
+          <div class="h-28 bg-gray-100"></div>
+          <div class="p-4 pb-5">
+            <p class="text-xs font-semibold tracking-wide text-violet-700">COURSE</p>
+            <h3 class="text-lg font-bold mt-1">Languages</h3>
+            <p class="text-sm text-gray-600 mt-1">Speak with confidence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mentors" class="bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold">Learn in three steps</h2>
+          <div class="flex flex-wrap gap-3 mt-5">
+            <span class="chip">Design</span>
+            <span class="chip">Code</span>
+            <span class="chip">Business</span>
+            <span class="chip">Languages</span>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step flex items-center gap-4 py-4">
+            <span class="num">1</span>
+            <span class="text-lg font-semibold">Pick a course</span>
+          </li>
+          <li class="step flex items-center gap-4 py-4">
+            <span class="num">2</span>
+            <span class="text-lg font-semibold">Learn weekly</span>
+          </li>
+          <li class="step flex items-center gap-4 py-4">
+            <span class="num">3</span>
+            <span class="text-lg font-semibold">Earn a certificate</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section id="pricing" class="max-w-7xl mx-auto px-6 pt-20 pb-10 text-center">
+      <h2 class="text-3xl font-extrabold">Start learning today</h2>
+      <p class="text-sm text-gray-600 mt-4">Free to start. Cancel anytime.</p>
+      <button
+        class="btn bg-violet-700 text-white text-sm font-semibold px-6 py-3 rounded-lg mt-6"
+      >
+        Browse courses
+      </button>
+
+      <footer class="border-t border-gray-200 mt-16 pt-6 text-xs text-gray-600">
+        © Lumen Academy · [YOUR EMAIL]
+      </footer>
+    </section>
+  </body>
+</html>

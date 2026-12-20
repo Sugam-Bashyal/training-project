@@ -1,0 +1,62 @@
+body {
+  font-family: "Nunito", system-ui, sans-serif;
+}
+
+.hero {
+  background: #f3eaff;
+}
+
+.search-box {
+  box-shadow: 0 1px 3px rgba(76, 29, 149, 0.08);
+}
+
+.nav-link:hover {
+  color: #6d28d9;
+}
+
+.btn {
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn:hover {
+  background-color: #5b21b6;
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible,
+input:focus-visible {
+  outline: 2px solid #6d28d9;
+  outline-offset: 2px;
+}
+
+.chip {
+  background: #f3eaff;
+  color: #6d28d9;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.4rem 0.9rem;
+  border-radius: 9999px;
+}
+
+.steps {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.step {
+  border-top: 1px solid #e5e7eb;
+}
+
+.num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  background: #6d28d9;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
